@@ -4,9 +4,9 @@
   <AppName>O2</AppName>
   <AppVersion>
     <MajorVersion>3</MajorVersion>
-    <MinorVersion>4</MinorVersion>
-    <Release>1</Release>
-    <Build>579</Build>
+    <MinorVersion>5</MinorVersion>
+    <Release>0</Release>
+    <Build>582</Build>
   </AppVersion>
   <DownloadURL>https://github.com/maurizuki/O2/releases/latest</DownloadURL>
 </Update>
